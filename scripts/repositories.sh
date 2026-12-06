@@ -12,14 +12,13 @@ REPOSITORIES_ACTIVE=(
     "fsferrara/agentic-engineering"
     "fsferrara/fsferrara.github.io"
     "fsferrara/sandbox"
+    "fsferrara/store"
     "fsferrara/auto-fix-pr"
     "fsferrara/code-review"
 )
 
 REPOSITORIES_ARCHIVE=(
-    "fsferrara/open-engineer"
     "fsferrara/pkm-agent-vault"
-    "fsferrara/modern-unix"
     "fsferrara/gha-learning"
     "fsferrara/bricobravo-app"
     "fsferrara/docusaurus-blog"
@@ -46,3 +45,4 @@ REPOSITORIES_ARCHIVE=(
 )
 
 REPOSITORIES_ALL=("${REPOSITORIES_ACTIVE[@]}" "${REPOSITORIES_ARCHIVE[@]}")
+
